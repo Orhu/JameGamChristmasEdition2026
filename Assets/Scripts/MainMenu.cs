@@ -1,13 +1,20 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-public class MenuButtons : MonoBehaviour
+public class MainMenu : MonoBehaviour
 {
     [SerializeField] string gameScene = "Game";
     [SerializeField] GameObject mainPanel;
     [SerializeField] GameObject settingsPanel;
     [SerializeField] GameObject creditsPanel;
-    
+
+    private void Start()
+    {
+        mainPanel.SetActive(true);
+        settingsPanel.SetActive(false);
+        creditsPanel.SetActive(false);
+    }
+
     public void Play()
     {
         SceneManager.LoadScene(gameScene);
@@ -45,12 +52,12 @@ public class MenuButtons : MonoBehaviour
     Application.Quit();
 #endif
     }
-    [SerializeField] GameObject quitButton;
+    //[SerializeField] GameObject quitButton;
 
-    void Start()
-    {
-#if UNITY_WEBGL || UNITY_IOS
-    quitButton.SetActive(false);
-#endif
-    }
+//    void Start()
+//    {
+//#if UNITY_WEBGL || UNITY_IOS
+//    quitButton.SetActive(false);
+//#endif
+//    }
 }
