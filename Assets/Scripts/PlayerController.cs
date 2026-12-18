@@ -4,10 +4,11 @@ using UnityEngine.InputSystem;
 
 public enum PlayerStates
 {
-    WALKING = 0,
-    PLAYINGDEAD = 1,
-    HIDING = 2,
-    CAUGHT = 3,
+    IDLE,
+    WALKING,
+    PLAYINGDEAD,
+    HIDING,
+    CAUGHT,
 }
 
 public class PlayerController : MonoBehaviour
@@ -64,10 +65,7 @@ public class PlayerController : MonoBehaviour
 
     void MovePlayer()
     {
-        // Make player walk
         Vector2 movement = new Vector2(Mathf.Round(dir.x), Mathf.Round(dir.y));
         rb.linearVelocity = Vector2.SmoothDamp(rb.linearVelocity, movement.normalized * currSpeed, ref currVel, 0.1f);
-
-        rb.angularVelocity = 0;
     }
 }
