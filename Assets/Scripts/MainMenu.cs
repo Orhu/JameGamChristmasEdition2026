@@ -12,23 +12,6 @@ public class MenuButtons : MonoBehaviour
     {
         SceneManager.LoadScene(gameScene);
     }
-
-    public void Quit()
-    {
-#if UNITY_EDITOR
-        UnityEditor.EditorApplication.isPlaying = false;
-#else
-    Application.Quit();
-#endif
-    }
-    [SerializeField] GameObject quitButton;
-
-    void Start()
-    {
-#if UNITY_WEBGL || UNITY_IOS
-    quitButton.SetActive(false);
-#endif
-    }
     
     public void OpenSettings()
     {
@@ -54,4 +37,20 @@ public class MenuButtons : MonoBehaviour
         creditsPanel.SetActive(false);
     }
 
+    public void Quit()
+    {
+#if UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+#else
+    Application.Quit();
+#endif
+    }
+    [SerializeField] GameObject quitButton;
+
+    void Start()
+    {
+#if UNITY_WEBGL || UNITY_IOS
+    quitButton.SetActive(false);
+#endif
+    }
 }
