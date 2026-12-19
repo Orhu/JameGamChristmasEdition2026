@@ -1,4 +1,3 @@
-using UnityEngine;
 
 public abstract class Actor
 {
@@ -14,5 +13,5 @@ public abstract class Actor
     }
 
     // Override when actor reacts to a fact like audio, anim, command, etc
-    protected virtual void OnFactChanged(string key, string value) { }
+    protected virtual void OnFactChanged(string factID, string value) { }
 }
