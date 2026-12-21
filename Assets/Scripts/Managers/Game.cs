@@ -15,7 +15,6 @@ public partial class Game : MonoBehaviour
     {
         loopEnded = false;
 
-        //TODO: Clear stuff
         World.Clear();
         Clock.Reset();
 

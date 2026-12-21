@@ -8,7 +8,7 @@ public partial class LoopClock
     //TODO(B): Make these public somewhere so they can be changed externally
     [NoAutoStaticsCleanup]
     static readonly (string name, float startsAt)[] phases =
-        { ("PreDinner", 0), ("Dinner", 200), ("PostDinner", 400), ("TreeLighting", 600)};
+        { (Phases.PreDinner, 0), (Phases.Dinner, 200), (Phases.PostDinner, 400), (Phases.TreeLighting, 600)};
 
     public void Reset() => Now = 0;
 
@@ -16,6 +16,6 @@ public partial class LoopClock
     {
         Now += dt;
         string phase = phases.Last(i => Now >= i.startsAt).name;
-        Game.World.Set("Phase", phase);
+        Game.World.Set(Facts.Phase, phase);
     }
 }

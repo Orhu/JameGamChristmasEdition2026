@@ -1,0 +1,80 @@
+using UnityEngine;
+
+public class Facts
+{
+    // Phase and player
+    public const string Phase = "Phase";
+    public const string PlayerRoom = "Player.Room";
+    public const string PlayerHasStepstool = "Player.Has.Stepstool";
+    public const string PlayerHasPlunger = "Player.Has.Plunger";
+
+    // Ham, oven, phone
+    public const string OvenOn = "Oven.On";
+    public const string HamCooking = "Ham.Cooking";
+    public const string HamBurned = "Ham.Burned";
+    public const string HamServed = "Ham.Served";
+    public const string PhoneRinging = "Phone.Ringing";
+    public const string PhoneRang = "Phone.Rang";
+    public const string PhoneHungUp = "Phone.HungUp";
+    public const string HostPhoneDone = "Host.PhoneDone";
+
+    // Music and cops
+    public const string MusicLoud = "Music.Loud";
+    public const string NeighborCalledCops = "Neighbor.CalledCops";
+    public const string CopsArrived = "Cops.Arrived";
+
+    // Da others
+    public const string ToiletClogged = "Toilet.Clogged";
+    public const string TvOn = "TV.On";
+    public const string MouseAlive = "Mouse.Alive";
+    public const string CatTrapped = "Cat.Trapped";
+    public const string HairdryerOn = "Hairdryer.On";
+    public const string TreePluggedIn = "Tree.PluggedIn";
+    public const string TreeLit = "Tree.Lit";
+
+    // Per-actor facts built from an actor id
+    public static string Room(string actorId) => actorId + ".Room";
+    public static string Watching(string actorId) => actorId + ".Watching"; // probably only used for that couple?
+    public static string Kissing(string actorId) => actorId + ".Kissing"; // in case we need this for host and other partiers
+}
+
+public static class Who
+{
+    public const string Host = "Host",
+                        Cat = "Cat", 
+                        Couple = "Couple", 
+                        Mouse = "Mouse", 
+                        Cops = "Cops", 
+                        Wisher = "Wisher", 
+                        Spilled = "Spilled",
+                        Partier = "Partier";
+}
+
+public static class Place
+{
+    public const string Den = "Den",
+                        Kitchen = "Kitchen", 
+                        Hallway = "Hallway", 
+                        MainRoom = "MainRoom", 
+                        LivingRoom = "LivingRoom",
+                        DiningRoom = "DiningRoom", 
+                        Bathroom = "Bathroom", 
+                        Basement = "Basement", 
+                        FrontDoor = "FrontDoor", 
+                        Outside = "Outside", // the backyard area? for the cat idk
+                        Mistletoe = "Mistletoe";
+}
+
+public static class Phases 
+{ 
+    public const string PreDinner = "PreDinner", 
+                        Dinner = "Dinner", 
+                        PostDinner = "PostDinner", 
+                        TreeLighting = "TreeLighting"; 
+}
+
+public static class Commands 
+{ 
+    public const string MoveTo = "MoveTo"; 
+}
+

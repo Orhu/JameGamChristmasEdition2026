@@ -27,18 +27,22 @@ class WaitStep : StepDefinition
     public override bool IsDone  => Game.Clock.Now - t0 >= s;
 }
 
-class ActorDo : StepDefinition
+class MoveStep : StepDefinition   // walk an NPC to a room: the link between a beat (just data) and an NPC (a GameObject)
 {
-    readonly string actorID;
-    bool done;
-    //TODO: More implementation needed since Actors are not set up
+    readonly string id, room; NPCActor npc; bool done;
+    public MoveStep(string id, string room) { this.id = id; this.room = room; }
     public override void Begin()
     {
-        //TODO
+        npc = Actor.Find(id) as NPCActor;
+        if (npc == null)
+        {   // a missing actor must never block the story
+            Debug.LogWarning($"[Beat] no NPC '{id}' to move to {room}; skipping");
+            done = true; return;
+        }
+        npc.MoveTo(room, () => done = true);
     }
-    
-    
-    public override bool IsDone => IsDone;
+    public override bool IsDone => done;
+    public override void Cancel() => npc?.CancelAll();
 }
 
 

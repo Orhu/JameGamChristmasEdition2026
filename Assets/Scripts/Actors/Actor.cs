@@ -1,6 +1,18 @@
 
-public abstract class Actor
+using System;
+using System.Collections.Generic;
+using Unity.Scripting.LifecycleManagement;
+using UnityEngine;
+
+[AutoStaticsCleanup]
+public abstract partial class Actor : MonoBehaviour
 {
+    public string actorID;
+
+    static readonly Dictionary<string, Actor> all = new();
+    public static Actor Find(string id) => all.GetValueOrDefault(id);
+    public virtual void CancelAll() { }
+
     // Everybody subscribes to OnFactChanged and evalutes if they care about what changed before doing anything
     protected virtual void OnEnable()
     {
