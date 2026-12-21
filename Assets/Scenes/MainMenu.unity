@@ -154,7 +154,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.4422193, y: 0.80189294}
   m_AnchorMax: {x: 0.5921604, y: 0.8582503}
-  m_AnchoredPosition: {x: 2.637001, y: -1.9127808}
+  m_AnchoredPosition: {x: 2.637001, y: -1.9127197}
   m_SizeDelta: {x: -8.723999, y: -1.6900024}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &200798867
@@ -573,7 +573,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.45027816, y: 0.85014325}
   m_AnchorMax: {x: 0.5512995, y: 0.9166787}
-  m_AnchoredPosition: {x: -1.4990005, y: -0.4869995}
+  m_AnchoredPosition: {x: -1.4990005, y: -0.48706055}
   m_SizeDelta: {x: 13, y: 3.1740112}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &663518251
@@ -679,6 +679,50 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 663518249}
   m_CullTransparentMesh: 1
+--- !u!1 &791200392
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 791200393}
+  - component: {fileID: 791200394}
+  m_Layer: 0
+  m_Name: VolumeSettings
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &791200393
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 791200392}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -39.516567, y: -1421.483, z: 0}
+  m_LocalScale: {x: 6.442428, y: 6.442428, z: 6.442428}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1461831194}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &791200394
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 791200392}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06fd015e06aacce459dbb9fba5f56430, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VolumeSettings
 --- !u!1 &858632786
 GameObject:
   m_ObjectHideFlags: 0
@@ -715,7 +759,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.33721933, y: 0.2926787}
   m_AnchorMax: {x: 0.67437977, y: 0.7143213}
-  m_AnchoredPosition: {x: -0.73443604, y: 0.000030517578}
+  m_AnchoredPosition: {x: -0.73443604, y: 0.000061035156}
   m_SizeDelta: {x: 1.4689941, y: 2.998993}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &877148958
@@ -1059,7 +1103,6 @@ MonoBehaviour:
   mainPanel: {fileID: 1576219845}
   settingsPanel: {fileID: 1461831193}
   creditsPanel: {fileID: 1411226132}
-  quitButton: {fileID: 2056282293}
 --- !u!1 &1112375538
 GameObject:
   m_ObjectHideFlags: 0
@@ -1488,7 +1531,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -0.000061035156}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1411226134
@@ -1540,6 +1583,7 @@ GameObject:
   - component: {fileID: 1461831194}
   - component: {fileID: 1461831196}
   - component: {fileID: 1461831195}
+  - component: {fileID: 1461831197}
   m_Layer: 5
   m_Name: SettingsPanel
   m_TagString: Untagged
@@ -1562,6 +1606,7 @@ RectTransform:
   m_Children:
   - {fileID: 200798866}
   - {fileID: 858632787}
+  - {fileID: 791200393}
   m_Father: {fileID: 1002061953}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -1607,6 +1652,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1461831193}
   m_CullTransparentMesh: 0
+--- !u!114 &1461831197
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1461831193}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06fd015e06aacce459dbb9fba5f56430, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VolumeSettings
 --- !u!1 &1476977415
 GameObject:
   m_ObjectHideFlags: 0
@@ -2244,7 +2301,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.432, y: 0.16371372}
   m_AnchorMax: {x: 0.5512995, y: 0.22785687}
-  m_AnchoredPosition: {x: 5.001999, y: -0.93096924}
+  m_AnchoredPosition: {x: 5.001999, y: -0.9309082}
   m_SizeDelta: {x: -0.039993286, y: -3.5809937}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1798029939
