@@ -7,7 +7,7 @@ public class VolumeSettings : MonoBehaviour
     [System.Serializable]
     public class Channel
     {
-        public string parameter MasterVolume;
+        public string parameter;
         public Slider slider;
         [Range(0.0001f, 1f)] public float defaultValue = 0.8f;
 
