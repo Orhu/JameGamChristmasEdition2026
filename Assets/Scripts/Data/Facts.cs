@@ -5,8 +5,7 @@ public static class Facts
     // Phase and player
     public const string Phase = "Phase"; // should be set to a phase
     public const string PlayerRoom = "Player.Room"; // should be set to a place
-    public const string PlayerHasStepstool = "Player.Has.Stepstool";
-    public const string PlayerHasPlunger = "Player.Has.Plunger";
+    public const string PlayerHeld = "Player.Held"; // should be set to an item
 
     // Ham, oven, phone
     public const string OvenOn = "Oven.On";
@@ -20,6 +19,7 @@ public static class Facts
 
     // Music and cops
     public const string MusicLoud = "Music.Loud";
+    public const string StereoOn = "Stereo.On";
     public const string NeighborCalledCops = "Neighbor.CalledCops";
     public const string CopsArrived = "Cops.Arrived";
 
@@ -27,7 +27,8 @@ public static class Facts
     public const string ToiletClogged = "Toilet.Clogged";
     public const string TvOn = "TV.On";
     public const string MouseAlive = "Mouse.Alive";
-    public const string CatTrappedIn = "Cat.Trapped"; // should be set to a place
+    public const string MouseTrapArmed = "Mouse.TrapArmed";
+    public const string CatTrappedIn = "Cat.TrappedIn"; // should be set to a place
     public const string HairdryerOn = "Hairdryer.On";
     public const string TreePluggedIn = "Tree.PluggedIn";
     public const string TreeLit = "Tree.Lit";
@@ -73,4 +74,13 @@ public static class Phases
                         PostDinner = "PostDinner", 
                         TreeLighting = "TreeLighting"; 
 }
+
+public static class Items
+{
+    public const string None = "None",
+                        Stepstool = "Stepstool",
+                        Plunger = "Plunger";
+}
+
+
 

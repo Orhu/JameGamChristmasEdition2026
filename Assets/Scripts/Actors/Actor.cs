@@ -1,4 +1,5 @@
 
+using NUnit.Framework;
 using System;
 using System.Collections.Generic;
 using Unity.Scripting.LifecycleManagement;
@@ -7,7 +8,7 @@ using UnityEngine;
 [AutoStaticsCleanup]
 public abstract partial class Actor : MonoBehaviour
 {
-    public string actorID;
+    [Value(typeof(Who), Strict = true)] public string actorID; // only NPC's use id's right now but im too lazy to move to npc code
 
     static readonly Dictionary<string, Actor> all = new();
     public static Actor Find(string id) => all.GetValueOrDefault(id);

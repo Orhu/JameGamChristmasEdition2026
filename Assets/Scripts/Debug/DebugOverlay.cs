@@ -5,7 +5,7 @@ using UnityEngine;
 public class DebugOverlay : MonoBehaviour
 {
     [SerializeField] BeatManager manager;
-    [SerializeField] InteractablePropActor[] props;          // oven, phone, stepstool... drag them in
+    [SerializeField] GameObject[] props;          // oven, phone, stepstool... drag them in
     Vector2 scroll; string result = "";
     [SerializeField, FactKey] List<string> watchedFacts;
     [SerializeField] bool showAllFacts;
@@ -35,9 +35,15 @@ public class DebugOverlay : MonoBehaviour
 
         foreach (var prop in props)
         {
-            GUI.enabled = prop.CanInteract();
-            if (GUILayout.Button($"{prop.name}: {prop.Prompt}")) 
-                prop.Interact();
+            IInteractable interact;
+            if (prop.TryGetComponent(out IInteractable interactable))
+            { 
+                interact = prop.GetComponent<IInteractable>();
+
+                GUI.enabled = interact.CanInteract();
+                if (GUILayout.Button($"{prop.name}: {interact.Prompt}"))
+                    interact.Interact();
+            }
         }
         GUI.enabled = true;
 

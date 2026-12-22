@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -10,6 +11,8 @@ public partial class Game : MonoBehaviour
     public static WorldState World = new();
     public static LoopClock Clock = new();
     public static BeatManager Beats;
+    public static PlayerInventory Inventory;
+    List<Scenario> Scenarios;
 
     public static event Action<string> Failed;
     public static event Action Won;
@@ -20,11 +23,15 @@ public partial class Game : MonoBehaviour
     private void Awake()
     {
         Beats = GetComponent<BeatManager>();
+        Inventory = FindAnyObjectByType<PlayerInventory>();
+        Scenarios = new List<Scenario>(GetComponentsInChildren<Scenario>());
+
         // Also takes care of initing the facts
         ResetLoop();
 
-        //TODO: Add & build beats/scenarios
-        Beats.Add(HamScenario.BuidScenario());
+        foreach (var scenario in Scenarios)
+            if (scenario != null && scenario.isEnabled)
+                Beats.Add(scenario.BuildScenario());
     }
 
     private void OnEnable()
@@ -48,6 +55,7 @@ public partial class Game : MonoBehaviour
         loopEnded = false;
         World.Clear();
         Clock.Reset();
+        Inventory.ClearInventory();
 
         World.InitLoopFacts();
     }

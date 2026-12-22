@@ -4,7 +4,7 @@ using UnityEngine;
 public class HamScenarioTests
 {
     // USING UNITY'S TESTasmdef 
-    [SetUp] public void Setup() => RunDebugSim.Start(HamScenario.BuidScenario(), Who.Host);
+    [SetUp] public void Setup() => RunDebugSim.Start<HamScenario>(Who.Host);
     [TearDown] public void Teardown() => RunDebugSim.Cleanup();
 
     [Test]

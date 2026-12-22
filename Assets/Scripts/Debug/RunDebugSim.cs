@@ -10,6 +10,15 @@ public class RunDebugSim
     public static string FailReason;
     public static bool Won;
 
+    public static T Start<T>(params string[] npcIds) where T : Scenario
+    {
+        var go = new GameObject(typeof(T).Name);
+        var scenario = go.AddComponent<T>();   
+        Start(scenario.BuildScenario(), npcIds);
+        spawned.Add(go);
+        return scenario;
+    }
+
     static void OnFailed(string reason) => FailReason = reason;
     static void OnWon() => Won = true;
 

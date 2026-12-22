@@ -51,8 +51,7 @@ public class WorldState
     {
         Set(Facts.Phase, Phases.PreDinner);
         Set(Facts.PlayerRoom, Place.MainRoom);
-        Set(Facts.PlayerHasStepstool, false);
-        Set(Facts.PlayerHasPlunger, false);
+        Set(Facts.PlayerHeld, Items.None);
 
         Set(Facts.OvenOn, false);
         Set(Facts.HamCooking, false);
@@ -64,6 +63,7 @@ public class WorldState
         Set(Facts.HostPhoneDone, false);
 
         Set(Facts.MusicLoud, false);
+        Set(Facts.StereoOn, false);
         Set(Facts.NeighborCalledCops, false);
         Set(Facts.CopsArrived, false);
 
@@ -71,6 +71,7 @@ public class WorldState
         Set(Facts.TvOn, false);
 
         Set(Facts.MouseAlive, true); // TRUE
+        Set(Facts.MouseTrapArmed, true); // TRUE
         Set(Facts.CatTrappedIn, Place.None);
         Set(Facts.HairdryerOn, false);
         Set(Facts.TreePluggedIn, false);

@@ -107,14 +107,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractablePropActor
   prompt: Press 'E' To Use
+  isInventoryItem: 0
   onlyWhen:
-  - key: Player.Has.Stepstool
-    value: true
+  - key: Player.Held
+    value: Stepstool
   - key: Oven.On
+    value: true
+  - key: Phone.Rang
     value: true
   thenSet:
   - key: Oven.On
     value: false
+  - key: Player.Held
+    value: None
 --- !u!61 &2371784019781106323
 BoxCollider2D:
   m_ObjectHideFlags: 0

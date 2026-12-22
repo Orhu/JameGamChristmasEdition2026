@@ -10,8 +10,8 @@ GameObject:
   m_Component:
   - component: {fileID: 4004577354563434750}
   - component: {fileID: 4511293198993427707}
-  - component: {fileID: 1508972410370468929}
   - component: {fileID: 7758085535696538730}
+  - component: {fileID: 7712326389767832780}
   m_Layer: 0
   m_Name: Stepstool
   m_TagString: Untagged
@@ -94,23 +94,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!114 &1508972410370468929
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5052983714660070168}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b1fa71d82f2098b45a588e9f6ed2d169, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::InteractablePropActor
-  prompt: Press 'E' To Use
-  onlyWhen: []
-  thenSet:
-  - key: Player.Has.Stepstool
-    value: true
 --- !u!61 &7758085535696538730
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -157,3 +140,17 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.5, y: 1.5}
   m_EdgeRadius: 0
+--- !u!114 &7712326389767832780
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5052983714660070168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9bfb64eb1f08d9042add57505365d7f1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PickupableProp
+  itemId: Stepstool
+  prompt: Pick up

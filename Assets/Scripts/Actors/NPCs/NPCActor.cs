@@ -1,13 +1,15 @@
+using NUnit.Framework;
 using System;
 using UnityEngine;
 using UnityEngine.Splines;
+
+
 
 public class NPCActor : Actor, IMoveable
 {
     [SerializeField] Spline navPath; // do we want this to be an array/list, will they need to know multiple spline paths to rooms?
     string destination; 
     Action pendingDone;
-
 
     //TODO: Set their room Fact on awake? (ActorID+.Room) that gets generated peractor
 

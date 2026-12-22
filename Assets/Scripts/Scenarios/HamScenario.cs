@@ -1,23 +1,30 @@
 using System.Collections.Generic;
+using UnityEngine;
 
-public class HamScenario
+public class HamScenario : Scenario
 {
-    public static IEnumerable<Beat> BuidScenario()
+    [Header("Timing (seconds)")]
+    [SerializeField] float cookStartTime = 20;
+    [SerializeField] float phoneRingDelay = 15;   // after the oven goes on
+    [SerializeField] float phoneCallLength = 20;
+    [SerializeField] float burnTime = 45;
+
+    public override IEnumerable<Beat> BuildScenario()
     {
         // One whole block on the timeline/flowchart
-        yield return new Beat("Ham.PutInOven").If(Conditions.ElapsedTime(20))
+        yield return new Beat("Ham.PutInOven").If(Conditions.ElapsedTime(cookStartTime))
                                               .Then(Step.MoveTo(Who.Host, Place.Kitchen),
                                                     Step.SetFact(Facts.OvenOn, true),
                                                     Step.SetFact(Facts.HamCooking, true));
 
         // One whole block on the timeline/flowchart
         yield return new Beat("Phone.Rings").If(Conditions.FactIs(Facts.HamCooking),
-                                                Conditions.FactHeldFor(Facts.OvenOn, true, 15)) //TODO: Arbitrary float, save this number somewhere and use as reference for rest of beat
+                                                Conditions.FactHeldFor(Facts.OvenOn, true, phoneRingDelay)) 
                                             .Then(Step.SetFact(Facts.PhoneRinging, true),
                                                   Step.SetFact(Facts.PhoneRang, true)); // in case we need to know it already happened l8r
 
         // One whole block on the timeline/flowchart
-        yield return new Beat("Host.AnsweresPhone").If(Conditions.FactIs(Facts.PhoneRinging))
+        yield return new Beat("Host.AnswersPhone").If(Conditions.FactIs(Facts.PhoneRinging))
                                                    .AbortIf(Conditions.FactIs(Facts.PhoneRinging, false))
                                                    .Then(Step.MoveTo(Who.Host, Place.Hallway),
                                                          Step.Wait(40), //TODO: Arbitrary float, save this number somewhere and use as reference for rest of beat
@@ -27,7 +34,7 @@ public class HamScenario
 
         // BRANCHING ENDINGS ===========================================================================
         // HAM IS EITHER BURNED OR SERVED
-        yield return new Beat("Ham.Burns").If(Conditions.FactIs(Facts.HamCooking), Conditions.FactHeldFor(Facts.OvenOn, true, 45)) //TODO: Use previous saved floats to calculate this instead of magic number
+        yield return new Beat("Ham.Burns").If(Conditions.FactIs(Facts.HamCooking), Conditions.FactHeldFor(Facts.OvenOn, true, phoneCallLength)) //TODO: Use previous saved floats to calculate this instead of magic number
                                           .Then(Step.SetFact(Facts.HamBurned, true));
 
         // Can resolve this scenario by getting the host off the phone, or turning the oven off. 
@@ -40,7 +47,7 @@ public class HamScenario
 
         // Host was interrupted and got back to take out ham in time (except, I assume they leave the oven on by accident for the breaker scenario? need to make sure we account for this in the conditions):
         // NOTE: I think im def missing some conditions for this beat
-        yield return new Beat("Host.ServesHam").If(callIsOver, Conditions.FactIs(Facts.HamBurned, false)) // Could add condition to check to see if ham was cooked a certain amount of time in case player turns off early, and ahve a "ham raw :( ending"
+        yield return new Beat("Host.ServesHam").If(callIsOver, Conditions.FactIs(Facts.HamBurned, false))
                                                .Then(Step.MoveTo(Who.Host, Place.Kitchen),               
                                                      Step.SetFact(Facts.HamCooking, false),
                                                      Step.MoveTo(Who.Host, Place.DiningRoom),
