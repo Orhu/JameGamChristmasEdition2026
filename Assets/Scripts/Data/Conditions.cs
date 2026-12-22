@@ -11,12 +11,13 @@ public static class Conditions
 
     // The fact has held this value for at least "t" seconds
     public static Func<bool> FactHeldFor(string factID, string val, float t) => () => Game.World.Is(factID, val) && Game.World.SecondsSinceChange(factID) >= t;
+    public static Func<bool> FactHeldFor(string factID, bool val, float t) => () => Game.World.Is(factID, val ? "true" : "false") && Game.World.SecondsSinceChange(factID) >= t;
 
     // "t" amount of time has passed in the game
     public static Func<bool> ElapsedTime(float t) => () => Game.Clock.Now >= t;
 
     // The current phase is = 
-    public static Func<bool> Phase(string phase) => FactIs("Phase", phase);
+    public static Func<bool> Phase(string phase) => FactIs(Facts.Phase, phase);
 
     // Any of these conditions were met (basically an "OR" operation)
     public static Func<bool> Any(params Func<bool>[] c) => () => c.Any(x => x());

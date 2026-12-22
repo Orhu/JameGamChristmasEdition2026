@@ -16,11 +16,15 @@ public abstract partial class Actor : MonoBehaviour
     // Everybody subscribes to OnFactChanged and evalutes if they care about what changed before doing anything
     protected virtual void OnEnable()
     {
+        if (!string.IsNullOrEmpty(actorID)) 
+            all[actorID] = this;
         Game.World.FactChanged += OnFactChanged;
     }
 
     protected virtual void OnDisable()
     {
+        if (!string.IsNullOrEmpty(actorID)) 
+            all.Remove(actorID);
         Game.World.FactChanged -= OnFactChanged;
     }
 

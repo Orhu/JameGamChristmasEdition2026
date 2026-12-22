@@ -1,10 +1,10 @@
 using UnityEngine;
 
-public class Facts
+public static class Facts
 {
     // Phase and player
-    public const string Phase = "Phase";
-    public const string PlayerRoom = "Player.Room";
+    public const string Phase = "Phase"; // should be set to a phase
+    public const string PlayerRoom = "Player.Room"; // should be set to a place
     public const string PlayerHasStepstool = "Player.Has.Stepstool";
     public const string PlayerHasPlunger = "Player.Has.Plunger";
 
@@ -15,7 +15,7 @@ public class Facts
     public const string HamServed = "Ham.Served";
     public const string PhoneRinging = "Phone.Ringing";
     public const string PhoneRang = "Phone.Rang";
-    public const string PhoneHungUp = "Phone.HungUp";
+    public const string PhoneInterrupted = "Phone.Interrupted";
     public const string HostPhoneDone = "Host.PhoneDone";
 
     // Music and cops
@@ -27,7 +27,7 @@ public class Facts
     public const string ToiletClogged = "Toilet.Clogged";
     public const string TvOn = "TV.On";
     public const string MouseAlive = "Mouse.Alive";
-    public const string CatTrapped = "Cat.Trapped";
+    public const string CatTrappedIn = "Cat.Trapped"; // should be set to a place
     public const string HairdryerOn = "Hairdryer.On";
     public const string TreePluggedIn = "Tree.PluggedIn";
     public const string TreeLit = "Tree.Lit";
@@ -53,16 +53,17 @@ public static class Who
 public static class Place
 {
     public const string Den = "Den",
-                        Kitchen = "Kitchen", 
-                        Hallway = "Hallway", 
-                        MainRoom = "MainRoom", 
+                        Kitchen = "Kitchen",
+                        Hallway = "Hallway",
+                        MainRoom = "MainRoom",
                         LivingRoom = "LivingRoom",
-                        DiningRoom = "DiningRoom", 
-                        Bathroom = "Bathroom", 
-                        Basement = "Basement", 
-                        FrontDoor = "FrontDoor", 
+                        DiningRoom = "DiningRoom",
+                        Bathroom = "Bathroom",
+                        Basement = "Basement",
+                        FrontDoor = "FrontDoor",
                         Outside = "Outside", // the backyard area? for the cat idk
-                        Mistletoe = "Mistletoe";
+                        Mistletoe = "Mistletoe",
+                        None = "None";
 }
 
 public static class Phases 
@@ -71,10 +72,5 @@ public static class Phases
                         Dinner = "Dinner", 
                         PostDinner = "PostDinner", 
                         TreeLighting = "TreeLighting"; 
-}
-
-public static class Commands 
-{ 
-    public const string MoveTo = "MoveTo"; 
 }
 

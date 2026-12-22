@@ -6,14 +6,18 @@ using UnityEngine;
 
 public class BeatManager : MonoBehaviour
 {
-    readonly List<Beat> Beats = new();
-    public void Add(IEnumerable<Beat> _bs) => Beats.AddRange(_bs);
+    readonly List<Beat> beats = new();
+    public IReadOnlyList<Beat> Beats => beats; // public accessor
+    public void Add(IEnumerable<Beat> _bs) => beats.AddRange(_bs);
 
-    private void Update()
+    private void Update() => DebugTick(Time.deltaTime);
+
+    public void DebugTick(float dt)
     {
+        // so i can access easily and run a bunch for my tests
         Game.Clock.GameTick(Time.deltaTime);
 
-        foreach (var beat in Beats)
+        foreach (var beat in beats)
         {
             if (!beat.enabled)
                 continue;

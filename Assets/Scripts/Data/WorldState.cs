@@ -1,26 +1,30 @@
 using System.Collections.Generic;
 using System;
+using System.Linq;
 
 public class WorldState
 {
     #region Variables
     class FactDataEntry { public string Value; public float ChangedAt; } // Data container so we can record a value and when it changed
-    readonly Dictionary<string, FactDataEntry> Facts;                    // The List of all Facts: <FactID, DataEntry>
+    readonly Dictionary<string, FactDataEntry> WorldFacts = new();                    // The List of all Facts: <FactID, DataEntry>
 
     // Events
     public event Action<string, string> FactChanged;                     // The Event called when a FAct Changes: <FactID (key), new (value)>
+
+    // FOR DEBUG TESTS:
+    public IEnumerable<KeyValuePair<string, string>> All => WorldFacts.Select(f => new KeyValuePair<string, string>(f.Key, f.Value.Value));
     #endregion
 
 
     #region Access Methods
-    public string Get(string factID) => Facts.TryGetValue(factID, out var fact) ? fact.Value : string.Empty;
+    public string Get(string factID) => WorldFacts.TryGetValue(factID, out var fact) ? fact.Value : string.Empty;
 
     public void Set(string factID, string value)
     {
         if (Get(factID) == value)
             return;
 
-        Facts[factID] = new FactDataEntry { Value = value, ChangedAt = Game.Clock.Now };
+        WorldFacts[factID] = new FactDataEntry { Value = value, ChangedAt = Game.Clock.Now };
         FactChanged?.Invoke(factID, value);
     }
 
@@ -36,8 +40,41 @@ public class WorldState
     // Lazy conditional check so I can read better :P
     public bool IsTrue(string factID) => Get(factID) == "true";
 
-    public float SecondsSinceChange(string factID) => Facts.TryGetValue(factID, out var fact) ? Game.Clock.Now - fact.ChangedAt : float.MaxValue;
+    public float SecondsSinceChange(string factID) => WorldFacts.TryGetValue(factID, out var fact) ? Game.Clock.Now - fact.ChangedAt : float.MaxValue;
 
-    public void Clear() => Facts.Clear();
+    public void Clear() => WorldFacts.Clear();
+    #endregion
+
+
+    #region Helpers
+    public void InitLoopFacts()
+    {
+        Set(Facts.Phase, Phases.PreDinner);
+        Set(Facts.PlayerRoom, Place.MainRoom);
+        Set(Facts.PlayerHasStepstool, false);
+        Set(Facts.PlayerHasPlunger, false);
+
+        Set(Facts.OvenOn, false);
+        Set(Facts.HamCooking, false);
+        Set(Facts.HamBurned, false);
+        Set(Facts.HamServed, false);
+        Set(Facts.PhoneRinging, false);
+        Set(Facts.PhoneRang, false);
+        Set(Facts.PhoneInterrupted, false);
+        Set(Facts.HostPhoneDone, false);
+
+        Set(Facts.MusicLoud, false);
+        Set(Facts.NeighborCalledCops, false);
+        Set(Facts.CopsArrived, false);
+
+        Set(Facts.ToiletClogged, false);
+        Set(Facts.TvOn, false);
+
+        Set(Facts.MouseAlive, true); // TRUE
+        Set(Facts.CatTrappedIn, Place.None);
+        Set(Facts.HairdryerOn, false);
+        Set(Facts.TreePluggedIn, false);
+        Set(Facts.TreeLit, false);
+    }
     #endregion
 }

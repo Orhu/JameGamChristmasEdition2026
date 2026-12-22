@@ -29,15 +29,18 @@ class WaitStep : StepDefinition
 
 class MoveStep : StepDefinition   // walk an NPC to a room: the link between a beat (just data) and an NPC (a GameObject)
 {
-    readonly string id, room; NPCActor npc; bool done;
+    readonly string id, room; 
+    IMoveable npc; 
+    bool done;
     public MoveStep(string id, string room) { this.id = id; this.room = room; }
     public override void Begin()
     {
-        npc = Actor.Find(id) as NPCActor;
+        npc = Actor.Find(id) as IMoveable;
         if (npc == null)
-        {   // a missing actor must never block the story
-            Debug.LogWarning($"[Beat] no NPC '{id}' to move to {room}; skipping");
-            done = true; return;
+        {   
+            Debug.LogWarning($"[Beat] no NPC '{id}' to move to {room}; skipping"); // for right now as im testing scenarios
+            done = true; 
+            return;
         }
         npc.MoveTo(room, () => done = true);
     }
@@ -51,11 +54,9 @@ public static class Step
 {
     public static StepDefinition SetFact(string factID, string val) => new InstantStep(() => Game.World.Set(factID, val));
     public static StepDefinition SetFact(string factID, bool val)   => new InstantStep(() => Game.World.Set(factID, val)); // bool override again
-
+    public static StepDefinition MoveTo(string npcId, string room)  => new MoveStep(npcId, room);
     public static StepDefinition Wait(float s) => new WaitStep(s);
 
-    //TODO:
-    // Step Do() // For actors
-    // Step Fail()
-    // Step Win()
+    public static StepDefinition Fail(string reason) => new InstantStep(() => Game.Fail(reason));
+    public static StepDefinition Win()               => new InstantStep(Game.Win);
 }
