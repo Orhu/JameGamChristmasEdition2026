@@ -5,6 +5,11 @@ using UnityEngine;
 
 public class PathingManager : MonoBehaviour
 {
+    #region SINGLETON PATTERN
+
+    public static PathingManager Instance {get; private set;}
+
+    #endregion
     // Holds the room graphs
     // Holds the graph of connections between rooms
 
@@ -67,6 +72,22 @@ public class PathingManager : MonoBehaviour
         
         totalPath.Reverse(); // slightly inefficient but it is what it is.
         return totalPath;
+    }
+
+    #endregion
+
+    #region UNITY FUNCTIONS
+
+    public void Awake()
+    {
+        if (Instance != null)
+        {
+            Destroy(this.gameObject);
+        }
+
+        Instance = this;
+
+        RunBuildNodeConnections();
     }
 
     #endregion

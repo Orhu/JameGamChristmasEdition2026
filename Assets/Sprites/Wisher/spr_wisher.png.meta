@@ -1,0 +1,572 @@
+fileFormatVersion: 2
+guid: 7330011613f7e5a468a36e13977bb2ea
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2034750309942694098
+    second: spr_wisher_0
+  - first:
+      213: 3491502173959837046
+    second: spr_wisher_1
+  - first:
+      213: -4693471411255694902
+    second: spr_wisher_2
+  - first:
+      213: 4531296790990776361
+    second: spr_wisher_3
+  - first:
+      213: 2994941506372931982
+    second: spr_wisher_4
+  - first:
+      213: -1274516071193682914
+    second: spr_wisher_5
+  - first:
+      213: 5368481306986327929
+    second: spr_wisher_6
+  - first:
+      213: 2024395459676184938
+    second: spr_wisher_7
+  - first:
+      213: 6381967074076197107
+    second: spr_wisher_8
+  - first:
+      213: -674648681277388004
+    second: spr_wisher_9
+  - first:
+      213: 6675978284256023799
+    second: spr_wisher_10
+  - first:
+      213: -254030757953044736
+    second: spr_wisher_11
+  - first:
+      213: -3413986104897695373
+    second: spr_wisher_12
+  - first:
+      213: 5712050288043971606
+    second: spr_wisher_13
+  - first:
+      213: -2357499029905581386
+    second: spr_wisher_14
+  - first:
+      213: -4160409182863213948
+    second: spr_wisher_15
+  - first:
+      213: -8956874911555011607
+    second: spr_wisher_16
+  - first:
+      213: 4538108156104837127
+    second: spr_wisher_17
+  - first:
+      213: -7408105854233365094
+    second: spr_wisher_18
+  - first:
+      213: 7666817573311440900
+    second: spr_wisher_19
+  - first:
+      213: 3234094589305758459
+    second: spr_wisher_20
+  - first:
+      213: 1632594059627897732
+    second: spr_wisher_21
+  - first:
+      213: 5000769765916916660
+    second: spr_wisher_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spr_wisher_Idle0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 930
+        width: 299
+        height: 270
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d010c650a2ec3c10800000000000000
+      internalID: 2034750309942694098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_wisher_Idle1
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 930
+        width: 299
+        height: 270
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 675516b7abe447030800000000000000
+      internalID: 3491502173959837046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_wisher_emote_Surprise0
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 920
+        width: 299
+        height: 280
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac927a85e907ddeb0800000000000000
+      internalID: -4693471411255694902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_wisher_emote_Surprise1
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 920
+        width: 299
+        height: 280
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9286fde6c6662ee30800000000000000
+      internalID: 4531296790990776361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_wisher_WalkF0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 630
+        width: 299
+        height: 270
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e819e62ae6b209920800000000000000
+      internalID: 2994941506372931982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_wisher_WalkF1
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 630
+        width: 299
+        height: 270
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1c59fbc262005ee0800000000000000
+      internalID: -1274516071193682914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_wisher_WalkB0
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 630
+        width: 299
+        height: 270
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97fae362e4da08a40800000000000000
+      internalID: 5368481306986327929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_wisher_WalkB1
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 630
+        width: 299
+        height: 271
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61a9e2e1f8181c10800000000000000
+      internalID: 2024395459676184938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_wisher_WalkL0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 330
+        width: 299
+        height: 270
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f00d82ad3d419850800000000000000
+      internalID: 6381967074076197107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_wisher_WalkL1
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 330
+        width: 299
+        height: 270
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b864c499a23a6f0800000000000000
+      internalID: -674648681277388004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_wisher_WalkL2
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 330
+        width: 299
+        height: 270
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f45d41f0e6d5ac50800000000000000
+      internalID: 6675978284256023799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_wisher_WalkL3
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 330
+        width: 299
+        height: 270
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f7f2e1f50897cf0800000000000000
+      internalID: -254030757953044736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_wisher_WalkR0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 30
+        width: 299
+        height: 270
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3711475c9b51f90d0800000000000000
+      internalID: -3413986104897695373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_wisher_WalkR1
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 30
+        width: 299
+        height: 271
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61457062977454f40800000000000000
+      internalID: 5712050288043971606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_wisher_WalkR2
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 30
+        width: 299
+        height: 270
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba56247f1b784fd0800000000000000
+      internalID: -2357499029905581386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_wisher_WalkR3
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 30
+        width: 299
+        height: 270
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a3a2714e14346c0800000000000000
+      internalID: -4160409182863213948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a241df9836ef8cb45873d25ff124492c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":299.0,"y":300.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      spr_wisher_Idle0: 2034750309942694098
+      spr_wisher_Idle1: 3491502173959837046
+      spr_wisher_WalkB0: 5368481306986327929
+      spr_wisher_WalkB1: 2024395459676184938
+      spr_wisher_WalkF0: 2994941506372931982
+      spr_wisher_WalkF1: -1274516071193682914
+      spr_wisher_WalkL0: 6381967074076197107
+      spr_wisher_WalkL1: -674648681277388004
+      spr_wisher_WalkL2: 6675978284256023799
+      spr_wisher_WalkL3: -254030757953044736
+      spr_wisher_WalkR0: -3413986104897695373
+      spr_wisher_WalkR1: 5712050288043971606
+      spr_wisher_WalkR2: -2357499029905581386
+      spr_wisher_WalkR3: -4160409182863213948
+      spr_wisher_emote_Surprise0: -4693471411255694902
+      spr_wisher_emote_Surprise1: 4531296790990776361
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
